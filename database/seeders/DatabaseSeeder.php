@@ -15,6 +15,10 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+                $this->call([
+        UserSeeder::class,
+        CategorySeeder::class,
+    ]);
         //panggil seeder bookshelfs
         //panggil seeder users
         //panggil seeder categories
